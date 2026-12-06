@@ -569,10 +569,10 @@ function setTheme(theme) {
   }
 }
 
-let savedTheme = 'dark';
+let savedTheme = 'light';
 
 try {
-  savedTheme = localStorage.getItem('iq-service-theme') || 'dark';
+  savedTheme = localStorage.getItem('iq-service-theme') || 'light';
 } catch (error) {
   console.warn('Не удалось прочитать тему', error);
 }
