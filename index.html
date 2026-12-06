@@ -281,24 +281,17 @@
 }
 
 .theme-toggle {
-  position: absolute;
-  z-index: 5;
-  top: 14px;
-  right: 14px;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 14px;
-  border: 1px solid var(--orange);
-  border-radius: 30px;
-  color: white;
-  background: rgba(15, 20, 26, .88);
-  font: inherit;
-  font-size: 12px;
-  font-weight: 800;
-  cursor: pointer;
-  backdrop-filter: blur(10px);
-  transition: .2s ease;
+  font-size: 14px;
+  padding: 11px 15px;
+}
+
+@media (max-width: 620px) {
+  .theme-toggle {
+    top: 8px;
+    right: 8px;
+    padding: 9px 12px;
+    font-size: 13px;
+  }
 }
 
 .theme-toggle:hover {
